@@ -894,5 +894,10 @@
 })();
 </script>
 <!--UPSELL_JS_END-->
-</body>
+<!--CARD_MEASURE_START--><script>(function(){
+  function send(n){if(window.dataLayer)(function(){dataLayer.push(arguments)})("event",n,{tool:"tategaki-gazou"});}
+  var p=document.querySelector(".locked-panel"),l=document.getElementById("limitNote");
+  if(p&&window.IntersectionObserver){var o=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting;})){send("pro_view");o.disconnect();}},{rootMargin:"0px 0px -25% 0px"});o.observe(p);}
+  if(l&&window.MutationObserver){var m=new MutationObserver(function(){if(l.textContent.trim()){send("limit_hit");m.disconnect();}});m.observe(l,{childList:true,characterData:true,subtree:true});}
+})();</script><!--CARD_MEASURE_END--></body>
 </html>
